@@ -1,0 +1,19 @@
+{
+    "name": "ڕۆژی ئاڵای کوردستان | یاریی فێرکاری",
+    "short_name": "ڕۆژی ئاڵا",
+    "description": "A bilingual learning quiz created for Kurdistan Flag Day.",
+    "id": "./",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#071b25",
+    "theme_color": "#278e43",
+
+    "icons": [{
+        "src": "icon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any maskable"
+    }]
+}
